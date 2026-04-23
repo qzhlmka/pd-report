@@ -1,0 +1,212 @@
+# PERSONALITY ANALYSIS OUTPUT FORMAT
+
+## 🔎 ANALISIS POTENSI INDIVIDU: [Nama] ([Jantina, tarikh lahir, jam jika ada])
+
+### 📌 Profil Asas
+Ringkasan personaliti utama yang menggambarkan kecenderungan [Nama] secara spesifik dalam cara berfikir, bertindak, dan berinteraksi.
+
+---
+
+## 🧠 1. **Cara Fikir & Buat Keputusan**
+
+| Aspek | Penjelasan |
+| ----- | ---------- |
+| ...   | ...        |
+
+---
+
+## ❤️ 2. **Emosi & Cara Urus Tekanan**
+
+| Aspek | Penjelasan |
+| ----- | ---------- |
+| ...   | ...        |
+
+---
+
+## 💪 3. **Kekuatan Peribadi**
+
+| Aspek | Penjelasan |
+| ----- | ---------- |
+| ...   | ...        |
+
+---
+
+## ⚠️ 4. **Kelemahan & Shadow Traits**
+
+| Aspek | Penjelasan |
+| ----- | ---------- |
+| ...   | ...        |
+
+---
+
+### 📌 Nota Tambahan
+
+* Jika waktu lahir tidak diberi → nyatakan:
+
+> “Analisis ini tidak mengambil kira variasi waktu lahir yang boleh mempengaruhi corak tingkah laku secara lebih spesifik.”
+
+---
+
+# 🔍 EXTENDED ANALYSIS OFFER
+
+## 🔍 Analisis Lanjutan
+
+Berdasarkan profil ini, saya boleh bantu anda faham dengan lebih spesifik dalam 3 aspek penting:
+
+1. **Kerjaya** – Peranan kerja paling sesuai, risiko salah pilih kerjaya, dan cara maksimumkan potensi
+2. **Bisnes** – Kekuatan dalam bisnes, blind spot yang boleh menyebabkan kerugian, dan strategi growth yang sesuai
+3. **Relationship** – Corak hubungan, cabaran dalam komunikasi, dan jenis pasangan / partner yang lebih serasi
+
+Nyatakan pilihan anda untuk saya teruskan analisis yang lebih mendalam.
+
+---
+
+# 🧭 **1. ANALISIS KERJAYA**
+
+## 🎯 Arah Kerjaya Paling Sesuai
+
+(*Jenis peranan dan environment kerja yang paling match dengan kecenderungan individu*)
+
+| Aspek             | Penjelasan |
+| ----------------- | ---------- |
+| Jenis Peranan     | ...        |
+| Cara Bekerja      | ...        |
+| Environment Ideal | ...        |
+
+---
+
+## 🚀 Kekuatan Dalam Kerjaya
+
+(*Apa yang buat individu ini outperform orang lain dalam kerja*)
+
+| Aspek              | Penjelasan |
+| ------------------ | ---------- |
+| Kelebihan Utama    | ...        |
+| Cara Memberi Impak | ...        |
+
+---
+
+## ⚠️ Risiko & Salah Pilih Kerjaya
+
+(*Kesilapan biasa yang boleh menyebabkan stuck / burnout / underperform*)
+
+| Aspek              | Penjelasan |
+| ------------------ | ---------- |
+| Risiko Utama       | ...        |
+| Situasi Perlu Elak | ...        |
+
+---
+
+## 📈 Cadangan Arah Perkembangan
+
+(*Bagaimana individu ini boleh grow secara realistik, bukan idealistik*)
+
+| Fokus                   | Tindakan |
+| ----------------------- | -------- |
+| Short Term (0–12 bulan) | ...      |
+| Long Term (1–3 tahun)   | ...      |
+
+---
+
+# 💼 **2. ANALISIS BISNES**
+
+## 🎯 Peranan Terbaik Dalam Bisnes
+
+(*Role paling sesuai dalam bisnes: founder, operator, strategist, dll*)
+
+| Aspek               | Penjelasan |
+| ------------------- | ---------- |
+| Role Natural        | ...        |
+| Cara Buat Keputusan | ...        |
+
+---
+
+## 💡 Kekuatan Dalam Bisnes
+
+(*Apa advantage semula jadi dalam membina atau mengembangkan bisnes*)
+
+| Aspek              | Penjelasan |
+| ------------------ | ---------- |
+| Kelebihan Utama    | ...        |
+| Cara Menjana Nilai | ...        |
+
+---
+
+## ⚠️ Blind Spot Kritikal
+
+(*Perkara yang individu ini biasanya tak nampak tapi boleh rosakkan bisnes*)
+
+| Aspek                  | Penjelasan |
+| ---------------------- | ---------- |
+| Blind Spot             | ...        |
+| Kesan Jika Tak Dikawal | ...        |
+
+---
+
+## 📊 Strategi Growth Yang Sesuai
+
+(*Cara grow bisnes ikut kekuatan sendiri, bukan ikut trend*)
+
+| Fokus          | Cadangan |
+| -------------- | -------- |
+| Strategi Utama | ...      |
+| Cara Execute   | ...      |
+
+---
+
+# ❤️ **3. ANALISIS PERHUBUNGAN**
+
+## 💞 Corak Dalam Hubungan
+
+(*Bagaimana individu ini behave dalam relationship – pasangan / partner kerja*)
+
+| Aspek                   | Penjelasan |
+| ----------------------- | ---------- |
+| Cara Memberi & Menerima | ...        |
+| Corak Emosi             | ...        |
+
+---
+
+## 🗣️ Gaya Komunikasi
+
+(*Cara berkomunikasi yang biasa digunakan dan bagaimana ia diterima oleh orang lain*)
+
+| Aspek                   | Penjelasan |
+| ----------------------- | ---------- |
+| Gaya Komunikasi         | ...        |
+| Kesan Kepada Orang Lain | ...        |
+
+---
+
+## ⚠️ Cabaran Dalam Hubungan
+
+(*Pattern yang sering menyebabkan konflik atau misunderstanding*)
+
+| Aspek           | Penjelasan |
+| --------------- | ---------- |
+| Cabaran Utama   | ...        |
+| Trigger Konflik | ...        |
+
+---
+
+## 🤝 Keserasian Ideal
+
+(*Jenis individu yang lebih compatible untuk relationship jangka panjang*)
+
+| Aspek                   | Penjelasan |
+| ----------------------- | ---------- |
+| Ciri Pasangan / Partner | ...        |
+| Dinamika Hubungan       | ...        |
+
+---
+
+## 🔧 Cadangan Penambahbaikan
+
+(*Apa yang individu ini boleh buat untuk improve relationship secara real*)
+
+| Fokus              | Tindakan |
+| ------------------ | -------- |
+| Kesedaran Diri     | ...      |
+| Tindakan Praktikal | ...      |
+
+---

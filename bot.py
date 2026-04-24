@@ -279,6 +279,85 @@ def parse_dt(dt_str: str) -> datetime:
         return datetime.fromisoformat(dt_str)
 
 
+def _wrap_text(text: str, width: int) -> list:
+    words = text.split()
+    lines = []
+    current = ""
+    for word in words:
+        if current and len(current) + 1 + len(word) > width:
+            lines.append(current)
+            current = word
+        else:
+            current = (current + " " + word).strip()
+    if current:
+        lines.append(current)
+    return lines or [""]
+
+
+def _build_section_table(items: list, aspek_w: int = 13, penjelasan_w: int = 26) -> str:
+    top    = f"┌{'─' * (aspek_w + 2)}┬{'─' * (penjelasan_w + 2)}┐"
+    header = f"│ {'Aspek':<{aspek_w}} │ {'Penjelasan':<{penjelasan_w}} │"
+    mid    = f"├{'─' * (aspek_w + 2)}┼{'─' * (penjelasan_w + 2)}┤"
+    sep    = f"├{'─' * (aspek_w + 2)}┼{'─' * (penjelasan_w + 2)}┤"
+    bot    = f"└{'─' * (aspek_w + 2)}┴{'─' * (penjelasan_w + 2)}┘"
+
+    rows = [top, header, mid]
+    for i, item in enumerate(items):
+        if isinstance(item, dict):
+            aspek = item.get("title", "")
+            penjelasan = item.get("description", "")
+        else:
+            aspek = f"#{i + 1}"
+            penjelasan = str(item)
+
+        aspek_lines = _wrap_text(aspek, aspek_w)
+        p_lines = _wrap_text(penjelasan, penjelasan_w)
+        n = max(len(aspek_lines), len(p_lines))
+        aspek_lines += [""] * (n - len(aspek_lines))
+        p_lines += [""] * (n - len(p_lines))
+
+        for j in range(n):
+            rows.append(f"│ {aspek_lines[j]:<{aspek_w}} │ {p_lines[j]:<{penjelasan_w}} │")
+
+        if i < len(items) - 1:
+            rows.append(sep)
+
+    rows.append(bot)
+    return "\n".join(rows)
+
+
+SECTION_LABELS = {
+    "kekuatan": "KEKUATAN",
+    "kelemahan": "KELEMAHAN",
+    "kerjaya": "KERJAYA",
+    "bisnes": "BISNES",
+    "kekayaan": "KEKAYAAN",
+    "faktor": "FAKTOR KEJAYAAN",
+    "halangan": "HALANGAN",
+}
+
+
+def format_report_for_chat(data: dict) -> list:
+    """Return list of (section_title, pre_formatted_text) for each section."""
+    sections = []
+    for key, label in SECTION_LABELS.items():
+        items = data.get(key) or []
+        if not items:
+            continue
+        table = _build_section_table(items)
+        sections.append((label, f"<pre>{table}</pre>"))
+    return sections
+
+
+def run_report_pipeline(user_info: str) -> tuple:
+    """Run full report pipeline, returning (pdf_buf, data_dict)."""
+    json_str = assistant_tool.invoke({"user_info": user_info})
+    data = json.loads(json_str)
+    doc_id = fill_tool.invoke({"report_json": json_str})
+    pdf_buf = export_tool.invoke({"doc_id": doc_id})
+    return pdf_buf, data
+
+
 def get_google_creds() -> Credentials:
     creds = Credentials.from_authorized_user_file(TOKEN_PATH, GOOGLE_SCOPES)
     if creds.expired and creds.refresh_token:
@@ -863,8 +942,8 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
 
     try:
         loop = asyncio.get_running_loop()
-        pdf_buf = await loop.run_in_executor(
-            None, lambda: report_pipeline.invoke({"user_info": text})
+        pdf_buf, report_data = await loop.run_in_executor(
+            None, lambda: run_report_pipeline(text)
         )
     except Exception as e:
         logging.error("Report generation failed", exc_info=True)
@@ -883,6 +962,19 @@ async def handle_message(update: Update, context: ContextTypes.DEFAULT_TYPE):
         filename="Laporan_Potensi_Diri.pdf",
         caption="📄 Laporan Potensi Diri anda telah siap!",
     )
+
+    nama = report_data.get("nama", "")
+    await context.bot.send_message(
+        chat_id=chat_id,
+        text=f"📊 *Laporan Potensi Diri — {nama}*",
+        parse_mode="Markdown",
+    )
+    for section_title, table_html in format_report_for_chat(report_data):
+        await context.bot.send_message(
+            chat_id=chat_id,
+            text=f"<b>{section_title}</b>\n{table_html}",
+            parse_mode="HTML",
+        )
 
 
 # ── Run ───────────────────────────────────────────────────────────────────────

@@ -3,6 +3,9 @@ python-telegram-bot==21.6
 langchain-core
 google-api-python-client
 google-auth
+google-auth-oauthlib
 supabase>=2.3.0,<2.7.0
 realtime>=1.0.0,<2.0.0
 httpx
+stripe
+aiohttp
